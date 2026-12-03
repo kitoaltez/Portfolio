@@ -1,8 +1,8 @@
 Hans Lee G. Langit
-Portfolio Resume
+System Developer | BS Information Technology Student
 
 Summary
-System Developer / IT Student passionate about solving complex problems through technology, building scalable applications, and collaborating on practical software solutions.
+Information Technology student specializing in system development, full-stack web applications, and Unity game systems. Focused on writing maintainable code, designing structured databases, and collaborating with teams to ship practical software.
 
 Education
 Bachelor of Science in Information Technology (Specializing in System Development)
@@ -11,22 +11,23 @@ PHINMA - University of Pangasinan | 2023 - Present
 Certifications and Awards
 - AWS Fundamentals Certificate of Completion | Zuitt Learning Institute | Jan 2026 - Mar 2026
 - Certificate of Achievement | CITE Dev Exhibit 1.0 | October 17, 2025
-- Certificates of Appreciation | CITE Success Ladder Levels 1 and 2 / Trojan Awards | 2024 - 2025
+- Certificates of Appreciation | CITE Success Ladder Levels 1 and 2 / Trojan Awards | A.Y. 2023 - 2025
 
 Projects
-- Arcane Conquest: 2D pixel RPG built with Unity C# and PHP
-- RegistrarConnect: institutional portal built with HTML, CSS, JavaScript, Vite, and Kotlin
-- Echoes of the Lighthouse: 3D open-world game built with Unity C# and MetaMask
-- Verif-AI: AI-powered scam detection platform built with Python, Vite, Node.js, MongoDB, and Git
+- Verif-AI (Capstone, 2025 - Present): Systems Analyst & Frontend Developer for an AI-powered scam detection platform (15+ categories, JWT/MFA, RBAC, audit logging) built with HTML, CSS, JavaScript, Vite, Python, Node.js, and MongoDB.
+- Echoes of the Lighthouse (2025 - 2026): 3D open-world exploration and puzzle game built with Unity C#, MetaMask, and Web3.
+- RegistrarConnect (2024 - 2025): Institutional student portal for document requests and approval tracking built with HTML, CSS, JavaScript, Vite, and Kotlin.
+- Arcane Conquest (2022 - 2023): 2D pixel RPG built with Unity C# and PHP.
 
 Skills
-- Python, JavaScript, Java, C#, Kotlin, PHP, HTML, CSS
-- Node.js, Vite, Unity, Git, GitHub, Visual Studio Code, MetaMask
-- MySQL, MongoDB, AWS (EC2, DynamoDB, S3, Lambda, API Gateway)
-- Teamwork, adaptability, communication, trainability, troubleshooting
+- Languages: Python, JavaScript, Java, C#, Kotlin, PHP, HTML5, CSS3
+- Frameworks & Tools: Node.js, Vite, Unity, Git, GitHub, Visual Studio Code, MetaMask (Web3)
+- Databases & Cloud: MySQL, MongoDB, AWS (EC2, DynamoDB, S3, Lambda, API Gateway)
+- Strengths: Systems analysis, troubleshooting, team collaboration, technical communication, adaptability
 
 Contact
+Email: hansleepo@gmail.com
 Phone: +63 976 661 3999
-hansleepo@gmail.com
-linkedin.com/in/hans-lee-langit-659999296
-https://kitoaltez.github.io/Portfolio/
+GitHub: https://github.com/kitoaltez
+LinkedIn: https://www.linkedin.com/in/hans-lee-langit-659999296
+Portfolio: https://kitoaltez.github.io/Portfolio/
