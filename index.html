@@ -3,258 +3,493 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Hans Lee G. Langit - BSIT student and System Developer specializing in full-stack web applications, Unity game systems, and cloud fundamentals.">
+    <meta name="description" content="Hans Lee G. Langit is a BSIT student and system developer building fast, reliable web applications, AI security interfaces, and Unity game systems.">
     <meta property="og:title" content="Hans Lee G. Langit | System Developer">
-    <meta property="og:description" content="Portfolio of Hans Lee G. Langit: full-stack web systems, AI scam detection capstone, and Unity games.">
+    <meta property="og:description" content="Portfolio of Hans Lee G. Langit: full stack web systems, Verif-AI scam detection capstone, and Unity games.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://kitoaltez.github.io/Portfolio/">
+    <meta name="theme-color" content="#0a0a0a">
     <title>Hans Lee G. Langit | System Developer</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="scroll-progress" aria-hidden="true">
+        <div class="scroll-progress-bar"></div>
+    </div>
+
     <header class="site-header">
-        <a class="brand" href="#top">Hans Lee Langit</a>
-        <div class="header-controls">
-            <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <div class="header-inner">
+            <a class="brand" href="#top">
+                <span class="brand-name">Hans Lee Langit</span>
+                <span class="brand-tag">System Dev</span>
+            </a>
+
+            <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+                <span class="menu-btn-icon" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+            </button>
+
+            <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+                <a href="#projects">Projects</a>
+                <a href="#stack">Stack</a>
+                <a href="#about">About</a>
+                <a href="#opensource">GitHub</a>
+                <a href="#contact">Contact</a>
+                <a class="nav-cta mobile-only" href="#contact">Hire me &rarr;</a>
+            </nav>
+
+            <a class="nav-cta desktop-only" href="#contact">Hire me &rarr;</a>
         </div>
-        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#experience">Education</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
     </header>
 
-    <main id="top">
-        <section class="hero" aria-label="Introduction">
-            <div class="hero-visual">
-                <img src="hero-character.svg" alt="Pixel-art system developer working at a computer">
-            </div>
+    <main id="main-content" tabindex="-1">
+        <!-- 2. Hero -->
+        <section id="top" class="hero" aria-label="Introduction">
             <div class="hero-content">
-                <p class="eyebrow">SYSTEM DEVELOPER <span>/</span> BSIT STUDENT</p>
-                <h1>Building reliable web systems, tools, and games.</h1>
+                <p class="hero-badge">
+                    <span class="badge-dot" aria-hidden="true"></span>
+                    AVAILABLE FOR HIRE &bull; 2026<span class="cursor-blink badge-cursor" aria-hidden="true">_</span>
+                </p>
+                <h1>
+                    Building systems<br>
+                    people actually use.<span class="cursor-blink h1-cursor" aria-hidden="true">|</span>
+                </h1>
                 <p class="hero-copy">
-                    I am Hans Lee G. Langit, an Information Technology student at PHINMA - University of Pangasinan specializing in system development, full-stack web applications, and Unity game systems.
+                    System developer and BSIT student specializing in full stack web applications, AI security interfaces, and Unity game systems. Built to be maintainable, accessible, and practical.
                 </p>
                 <div class="hero-actions">
-                    <a class="button primary" href="#projects">See Projects</a>
+                    <a class="button primary" href="#projects">View projects &rarr;</a>
                     <a class="button ghost" href="resume.html" target="_blank" rel="noopener noreferrer">View Resume</a>
-                    <a class="button ghost" href="https://github.com/kitoaltez" target="_blank" rel="noopener noreferrer">GitHub</a>
-                    <a class="button ghost" href="https://www.linkedin.com/in/hans-lee-langit-659999296" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 </div>
+                <ul class="hero-tech-row" aria-label="Core technologies">
+                    <li>Python</li>
+                    <li>JavaScript</li>
+                    <li>Node.js</li>
+                    <li>Unity C#</li>
+                    <li>MongoDB</li>
+                    <li>AWS</li>
+                </ul>
             </div>
-        </section>
 
-        <section id="about" class="panel reveal">
-            <h2>About Me</h2>
-            <p>
-                I am pursuing a Bachelor of Science in Information Technology at PHINMA - University of Pangasinan, focusing on system development. My work bridges backend logic, responsive frontends, and structured database design.
-            </p>
-            <p>
-                From multi-model AI security dashboards and student portals to 2D/3D Unity games, I focus on turning requirements into maintainable, user-friendly software alongside collaborative teams.
-            </p>
-        </section>
-
-        <section id="skills" class="panel reveal">
-            <h2>Technical Skills</h2>
-            <div class="skill-grid" aria-label="Technical skills grouped by category">
-                <article class="skill-group">
-                    <h3>Languages</h3>
-                    <ul class="skill-list">
-                        <li>Python, JavaScript, Java, C#, Kotlin, PHP</li>
-                        <li>Semantic HTML5 &amp; Responsive CSS3</li>
-                    </ul>
-                </article>
-                <article class="skill-group">
-                    <h3>Frameworks &amp; Tools</h3>
-                    <ul class="skill-list">
-                        <li>Node.js, Vite, Unity</li>
-                        <li>Git, GitHub, VS Code, MetaMask (Web3)</li>
-                    </ul>
-                </article>
-                <article class="skill-group">
-                    <h3>Databases &amp; Cloud</h3>
-                    <ul class="skill-list">
-                        <li>MySQL &amp; MongoDB</li>
-                        <li>AWS: EC2, DynamoDB, S3, Lambda, API Gateway</li>
-                        <li>Serverless deployment fundamentals</li>
-                    </ul>
-                </article>
-                <article class="skill-group">
-                    <h3>Engineering Strengths</h3>
-                    <ul class="skill-list">
-                        <li>Systems analysis &amp; troubleshooting</li>
-                        <li>Team collaboration &amp; technical communication</li>
-                        <li>Adaptability &amp; continuous learning</li>
-                    </ul>
-                </article>
-            </div>
-        </section>
-
-        <section id="experience" class="panel reveal">
-            <h2>Education &amp; Certifications</h2>
-            <div class="timeline" aria-label="Education and certifications timeline">
-                <article class="timeline-item">
-                    <h3>PHINMA - University of Pangasinan</h3>
-                    <p class="timeline-meta">2023 - Present | Bachelor of Science in Information Technology</p>
-                    <p>Specializing in System Development while building full-stack web applications, institutional portals, and Unity games through academic and capstone projects.</p>
-                </article>
-                <article class="timeline-item">
-                    <h3>AWS Fundamentals Certificate of Completion</h3>
-                    <p class="timeline-meta">Jan 2026 - Mar 2026 | Zuitt Learning Institute</p>
-                    <p>Completed hands-on cloud fundamentals training covering EC2, DynamoDB, S3, Lambda, API Gateway, and serverless application deployment.</p>
-                </article>
-                <article class="timeline-item">
-                    <h3>CITE Dev Exhibit 1.0</h3>
-                    <p class="timeline-meta">October 17, 2025 | Certificate of Achievement</p>
-                    <p>Recognized for participation and project presentation in the CITE development exhibit.</p>
-                </article>
-                <article class="timeline-item">
-                    <h3>CITE Success Ladder &amp; Trojan Awards</h3>
-                    <p class="timeline-meta">A.Y. 2023 - 2025 | PHINMA University of Pangasinan</p>
-                    <p>Received Certificates of Appreciation for completing Success Ladder Level 1 and Level 2 requirements, including the Trojan Awards 2025.</p>
-                </article>
-            </div>
-        </section>
-
-        <section class="panel reveal featured-project" aria-labelledby="featured-project-title">
-            <div class="section-heading">
-                <h2 id="featured-project-title">Featured Project</h2>
-                <p>Capstone system development work</p>
-            </div>
-            <article class="featured-card">
-                <img src="verif-ai.svg" alt="Preview illustration for Verif-AI scam detection platform">
-                <div class="card-body">
-                    <p class="eyebrow">FEATURED <span>/</span> CAPSTONE (2025 - PRESENT)</p>
-                    <h3>Verif-AI - AI-Powered Scam Detection Platform</h3>
-                    <p>
-                        Systems Analyst and Frontend Developer for a multi-model NLP platform that classifies 15+ scam categories in real time with confidence scoring and security-focused controls.
-                    </p>
-                    <ul class="stack-tags" aria-label="Tech stack for Verif-AI">
-                        <li>HTML</li>
-                        <li>CSS</li>
-                        <li>JavaScript</li>
-                        <li>Vite</li>
-                        <li>Python</li>
-                        <li>Node.js</li>
-                        <li>MongoDB</li>
-                    </ul>
-                    <p class="project-note">
-                        Key contributions: JWT/MFA authentication flows, RBAC, BCrypt password hashing, rate limiting, audit logging, and an admin performance dashboard.
-                    </p>
-                    <div class="project-links">
-                        <a class="button primary" href="https://github.com/kitoaltez" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
-                        <span class="status-badge">Capstone &bull; Demo Available on Request</span>
+            <div class="hero-terminal-wrap" data-parallax="0.1">
+                <div class="terminal-float">
+                    <div class="terminal-card" data-tilt="hero" role="region" aria-label="Developer code snippet">
+                        <div class="stage-sheen" aria-hidden="true"></div>
+                        <div class="terminal-bar" aria-hidden="true">
+                            <div class="terminal-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <span class="terminal-title">hans.config.ts</span>
+                            <span class="terminal-status">UTF-8</span>
+                        </div>
+                        <pre class="terminal-code"><code><span class="tok-comment">// building reliable software</span>
+<span class="tok-kw">const</span> <span class="tok-id">hans</span> = {
+  <span class="tok-key">role</span>: <span class="tok-str">"System Developer"</span>,
+  <span class="tok-key">school</span>: <span class="tok-str">"PHINMA UPang"</span>,
+  <span class="tok-key">stack</span>: [<span class="tok-str">"Python"</span>, <span class="tok-str">"JS"</span>, <span class="tok-str">"Node"</span>, <span class="tok-str">"C#"</span>],
+  <span class="tok-key">cloud</span>: <span class="tok-str">"AWS Fundamentals"</span>,
+  <span class="tok-key">capstone</span>: <span class="tok-str">"Verif-AI"</span>,
+  <span class="tok-key">open</span>: <span class="tok-bool">true</span>
+};</code></pre>
                     </div>
                 </div>
-            </article>
+            </div>
         </section>
 
-        <section id="projects" class="panel reveal">
-            <div class="section-heading">
-                <h2>Selected Projects</h2>
-                <p id="carousel-status" class="carousel-status" aria-live="polite">Project 1 of 3</p>
+        <!-- 3. Projects -->
+        <section id="projects" class="section" aria-labelledby="projects-title">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <div>
+                        <p class="eyebrow">// SELECTED WORK</p>
+                        <h2 id="projects-title">Projects<span class="accent-dot">.</span></h2>
+                    </div>
+                    <div class="filter-bar" role="group" aria-label="Filter projects by category">
+                        <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All (4)</button>
+                        <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web &amp; AI</button>
+                        <button class="filter-btn" type="button" data-filter="game" aria-pressed="false">Unity Games</button>
+                        <button class="filter-btn" type="button" data-filter="web3" aria-pressed="false">Web3</button>
+                    </div>
+                </div>
+
+                <p id="filter-status" class="sr-only" aria-live="polite">Showing 4 projects.</p>
+
+                <div class="project-list">
+                    <article class="project-row glow-card reveal" data-category="web" data-tilt="card">
+                        <div class="project-info">
+                            <p class="project-tag">FEATURED CAPSTONE &bull; PYTHON &bull; NODE.JS &bull; MONGODB</p>
+                            <h3>Verif-AI &mdash; Scam Detection Platform</h3>
+                            <p>
+                                Multi model NLP platform classifying 15+ scam categories in real time with confidence scoring, JWT/MFA authentication, RBAC, BCrypt hashing, rate limiting, audit logging, and an admin monitoring dashboard.
+                            </p>
+                            <ul class="stack-chips" aria-label="Tech stack for Verif-AI">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                                <li>Vite</li>
+                                <li>Python</li>
+                                <li>Node.js</li>
+                                <li>MongoDB</li>
+                            </ul>
+                            <div class="project-actions">
+                                <button class="link-action" type="button" data-case-study="verif-ai">Read case study &rarr;</button>
+                                <a class="link-muted" href="https://github.com/kitoaltez" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+                                <span class="meta-pill">3 screenshots</span>
+                                <span class="meta-pill">Demo on request</span>
+                            </div>
+                        </div>
+                        <div class="project-media">
+                            <img src="assets/verif_admin.png" loading="lazy" decoding="async" alt="Verif-AI admin dashboard showing model health metrics and loaded verif-ai-bert model">
+                        </div>
+                    </article>
+
+                    <article class="project-row glow-card reveal" data-category="game web3" data-tilt="card">
+                        <div class="project-info">
+                            <p class="project-tag">2025&ndash;2026 &bull; UNITY 3D &bull; METAMASK &bull; WEB3</p>
+                            <h3>Echoes of the Lighthouse</h3>
+                            <p>
+                                3D open world exploration and puzzle game featuring sound based navigation, custom inventory and shop systems, event driven storytelling, and Web3 digital asset ownership.
+                            </p>
+                            <ul class="stack-chips" aria-label="Tech stack for Echoes of the Lighthouse">
+                                <li>Unity C#</li>
+                                <li>MetaMask</li>
+                                <li>Web3</li>
+                            </ul>
+                            <div class="project-actions">
+                                <button class="link-action" type="button" data-case-study="echoes">Read case study &rarr;</button>
+                                <a class="link-muted" href="https://github.com/kitoaltez" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+                                <span class="meta-pill">2 screenshots</span>
+                                <span class="meta-pill">Academic</span>
+                            </div>
+                        </div>
+                        <div class="project-media">
+                            <img src="assets/echo_landing.png" loading="lazy" decoding="async" alt="Echoes of the Lighthouse title screen with glowing lighthouse and character">
+                        </div>
+                    </article>
+
+                    <article class="project-row glow-card reveal" data-category="web" data-tilt="card">
+                        <div class="project-info">
+                            <p class="project-tag">2024&ndash;2025 &bull; HTML &bull; JS &bull; VITE &bull; KOTLIN</p>
+                            <h3>RegistrarConnect</h3>
+                            <p>
+                                Streamlined institutional school portal for digital transactions, document claiming requests, student profiles, admin approval dashboards, and real time status tracking.
+                            </p>
+                            <ul class="stack-chips" aria-label="Tech stack for RegistrarConnect">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                                <li>Vite</li>
+                                <li>Kotlin</li>
+                            </ul>
+                            <div class="project-actions">
+                                <button class="link-action" type="button" data-case-study="registrar">Read case study &rarr;</button>
+                                <a class="link-muted" href="https://github.com/kitoaltez" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+                                <span class="meta-pill">4 screenshots</span>
+                                <span class="meta-pill">Academic</span>
+                            </div>
+                        </div>
+                        <div class="project-media project-media-top">
+                            <img src="assets/register_web_admin_1.png" loading="lazy" decoding="async" alt="RegistrarConnect web admin console showing pending requests and activity feed">
+                        </div>
+                    </article>
+
+                    <article class="project-row glow-card reveal" data-category="game" data-tilt="card">
+                        <div class="project-info">
+                            <p class="project-tag">2022&ndash;2023 &bull; UNITY 2D &bull; PHP</p>
+                            <h3>Arcane Conquest</h3>
+                            <p>
+                                2D pixel RPG built with world exploration, enemy and boss battles, storyline progression, and backend game data management powered by PHP.
+                            </p>
+                            <ul class="stack-chips" aria-label="Tech stack for Arcane Conquest">
+                                <li>Unity C#</li>
+                                <li>PHP</li>
+                            </ul>
+                            <div class="project-actions">
+                                <button class="link-action" type="button" data-case-study="arcane">Read case study &rarr;</button>
+                                <a class="link-muted" href="https://github.com/kitoaltez" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+                                <span class="meta-pill">5 screenshots</span>
+                                <span class="meta-pill">Academic</span>
+                            </div>
+                        </div>
+                        <div class="project-media">
+                            <img src="assets/arcane_title_2.png" loading="lazy" decoding="async" alt="Arcane Conquest 2D pixel RPG in-game title screen">
+                        </div>
+                    </article>
+                </div>
+
+                <div class="project-empty" hidden>
+                    <p>No projects match this filter right now.</p>
+                    <button class="button ghost small" type="button" data-reset-filter>Show all projects</button>
+                </div>
             </div>
-            <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Selected projects">
-                <button class="carousel-btn prev" type="button" aria-label="Previous project">&#8592;</button>
-                <div class="carousel-track-container">
-                    <ul class="carousel-track">
-                        <li class="carousel-slide current-slide">
-                            <article class="project-card">
-                                <img src="arcane-conquest.svg" alt="Preview illustration for Arcane Conquest">
-                                <div class="card-body">
-                                    <h3>Arcane Conquest</h3>
-                                    <p class="timeline-meta">2nd Year, 1st Semester | 2022 - 2023</p>
-                                    <p>
-                                        2D pixel RPG featuring world exploration, enemy and boss battles, storyline progression, and backend game data management.
-                                    </p>
-                                    <ul class="stack-tags" aria-label="Tech stack for Arcane Conquest">
-                                        <li>Unity C#</li>
-                                        <li>PHP</li>
-                                    </ul>
-                                    <div class="project-links">
-                                        <a class="button ghost" href="https://github.com/kitoaltez" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
-                                        <span class="status-badge">Academic Project</span>
-                                    </div>
-                                </div>
-                            </article>
-                        </li>
-                        <li class="carousel-slide">
-                            <article class="project-card">
-                                <img src="registrar-connect.svg" alt="Preview illustration for RegistrarConnect">
-                                <div class="card-body">
-                                    <h3>RegistrarConnect</h3>
-                                    <p class="timeline-meta">3rd Year | 2024 - 2025</p>
-                                    <p>
-                                        Streamlined school portal for digital transactions, document claiming requests, student profiles, admin approval dashboards, and real-time status tracking.
-                                    </p>
-                                    <ul class="stack-tags" aria-label="Tech stack for RegistrarConnect">
-                                        <li>HTML</li>
-                                        <li>CSS</li>
-                                        <li>JavaScript</li>
-                                        <li>Vite</li>
-                                        <li>Kotlin</li>
-                                    </ul>
-                                    <div class="project-links">
-                                        <a class="button ghost" href="https://github.com/kitoaltez" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
-                                        <span class="status-badge">Academic Project</span>
-                                    </div>
-                                </div>
-                            </article>
-                        </li>
-                        <li class="carousel-slide">
-                            <article class="project-card">
-                                <img src="echoes-lighthouse.svg" alt="Preview illustration for Echoes of the Lighthouse">
-                                <div class="card-body">
-                                    <h3>Echoes of the Lighthouse</h3>
-                                    <p class="timeline-meta">3rd Year, 2nd Semester | 2025 - 2026</p>
-                                    <p>
-                                        3D open-world exploration and puzzle game with sound-based navigation, custom inventory and shop systems, event-driven storytelling, and Web3 digital asset ownership.
-                                    </p>
-                                    <ul class="stack-tags" aria-label="Tech stack for Echoes of the Lighthouse">
-                                        <li>Unity C#</li>
-                                        <li>MetaMask</li>
-                                        <li>Web3</li>
-                                    </ul>
-                                    <div class="project-links">
-                                        <a class="button ghost" href="https://github.com/kitoaltez" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
-                                        <span class="status-badge">Academic Project</span>
-                                    </div>
-                                </div>
-                            </article>
-                        </li>
+        </section>
+
+        <!-- 4. Tech Stack -->
+        <section id="stack" class="section surface-band" aria-labelledby="stack-title">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <div>
+                        <p class="eyebrow">// TOOLS &amp; TECHNOLOGIES</p>
+                        <h2 id="stack-title">The stack<span class="accent-dot">.</span></h2>
+                    </div>
+                </div>
+
+                <div class="stack-group reveal">
+                    <p class="stack-category">LANGUAGES</p>
+                    <div class="stack-grid">
+                        <div class="stack-item glow-card"><span class="stack-glyph" aria-hidden="true">PY</span><span>Python</span></div>
+                        <div class="stack-item glow-card"><span class="stack-glyph" aria-hidden="true">JS</span><span>JavaScript</span></div>
+                        <div class="stack-item glow-card"><span class="stack-glyph" aria-hidden="true">JV</span><span>Java</span></div>
+                        <div class="stack-item glow-card"><span class="stack-glyph" aria-hidden="true">C#</span><span>C#</span></div>
+                        <div class="stack-item glow-card"><span class="stack-glyph" aria-hidden="true">KT</span><span>Kotlin</span></div>
+                        <div class="stack-item glow-card"><span class="stack-glyph" aria-hidden="true">PH</span><span>PHP</span></div>
+                        <div class="stack-item glow-card"><span class="stack-glyph" aria-hidden="true">&lt;/&gt;</span><span>HTML5</span></div>
+                        <div class="stack-item glow-card"><span class="stack-glyph" aria-hidden="true">#</span><span>CSS3</span></div>
+                    </div>
+                </div>
+
+                <div class="stack-group reveal">
+                    <p class="stack-category">FRAMEWORKS, TOOLS &amp; ENGINES</p>
+                    <div class="stack-grid">
+                        <div class="stack-item glow-card"><span class="stack-glyph" aria-hidden="true">N</span><span>Node.js</span></div>
+                        <div class="stack-item glow-card"><span class="stack-glyph" aria-hidden="true">V</span><span>Vite</span></div>
+                        <div class="stack-item glow-card"><span class="stack-glyph" aria-hidden="true">U</span><span>Unity</span></div>
+                        <div class="stack-item glow-card"><span class="stack-glyph" aria-hidden="true">G</span><span>Git</span></div>
+                        <div class="stack-item glow-card"><span class="stack-glyph" aria-hidden="true">GH</span><span>GitHub</span></div>
+                        <div class="stack-item glow-card"><span class="stack-glyph" aria-hidden="true">VS</span><span>VS Code</span></div>
+                        <div class="stack-item glow-card"><span class="stack-glyph" aria-hidden="true">W3</span><span>MetaMask</span></div>
+                    </div>
+                </div>
+
+                <div class="stack-group reveal">
+                    <p class="stack-category">DATABASES &amp; CLOUD</p>
+                    <div class="stack-grid">
+                        <div class="stack-item glow-card"><span class="stack-glyph" aria-hidden="true">SQ</span><span>MySQL</span></div>
+                        <div class="stack-item glow-card"><span class="stack-glyph" aria-hidden="true">DB</span><span>MongoDB</span></div>
+                        <div class="stack-item glow-card"><span class="stack-glyph" aria-hidden="true">EC</span><span>AWS EC2</span></div>
+                        <div class="stack-item glow-card"><span class="stack-glyph" aria-hidden="true">DY</span><span>DynamoDB</span></div>
+                        <div class="stack-item glow-card"><span class="stack-glyph" aria-hidden="true">S3</span><span>AWS S3</span></div>
+                        <div class="stack-item glow-card"><span class="stack-glyph" aria-hidden="true">&lambda;</span><span>Lambda</span></div>
+                        <div class="stack-item glow-card"><span class="stack-glyph" aria-hidden="true">GW</span><span>API Gateway</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tagline Reveal Moment (scroll-experience + B11) -->
+        <section class="tagline-section" aria-label="Engineering mindset">
+            <div class="container">
+                <p class="tagline-label">// PHILOSOPHY</p>
+                <p class="tagline-reveal" data-tagline-reveal>
+                    Turning complex requirements into maintainable web systems, accessible interfaces, and interactive worlds built with real teams.
+                </p>
+            </div>
+        </section>
+
+        <!-- 5. About & Credentials -->
+        <section id="about" class="section" aria-labelledby="about-title">
+            <div class="container about-grid">
+                <div class="about-content reveal">
+                    <p class="eyebrow">// ABOUT</p>
+                    <h2 id="about-title">About me<span class="accent-dot">.</span></h2>
+                    <p>
+                        I am Hans Lee G. Langit, pursuing a Bachelor of Science in Information Technology at PHINMA University of Pangasinan with a specialization in System Development.
+                    </p>
+                    <p>
+                        My work sits between backend logic, responsive interfaces, and structured databases. Whether designing system workflows for an AI scam detection capstone or scripting game loops in Unity C#, I start by breaking down requirements clearly before writing code.
+                    </p>
+                    <p>
+                        I enjoy collaborating with teams, troubleshooting tricky problems, and continuously picking up modern cloud and full stack practices through hands on builds.
+                    </p>
+                    <ul class="stat-chips" aria-label="Verified highlights">
+                        <li>BSIT &bull; 2023&ndash;Present</li>
+                        <li>4 Academic &amp; Capstone Builds</li>
+                        <li>AWS Fundamentals Certified</li>
+                        <li>CITE Dev Exhibit 1.0</li>
                     </ul>
                 </div>
-                <button class="carousel-btn next" type="button" aria-label="Next project">&#8594;</button>
-            </div>
-            <div class="carousel-dots" role="tablist" aria-label="Choose a project slide">
-                <button class="carousel-dot active" type="button" role="tab" aria-selected="true" aria-label="Slide 1: Arcane Conquest"></button>
-                <button class="carousel-dot" type="button" role="tab" aria-selected="false" aria-label="Slide 2: RegistrarConnect"></button>
-                <button class="carousel-dot" type="button" role="tab" aria-selected="false" aria-label="Slide 3: Echoes of the Lighthouse"></button>
+
+                <aside class="credentials-card glow-card reveal" aria-label="Education and certifications">
+                    <div class="terminal-bar compact" aria-hidden="true">
+                        <div class="terminal-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <span class="terminal-title">credentials.log</span>
+                    </div>
+                    <div class="timeline">
+                        <article class="timeline-item">
+                            <p class="timeline-meta">2023&ndash;PRESENT &bull; DEGREE</p>
+                            <h3>PHINMA University of Pangasinan</h3>
+                            <p>BS Information Technology, System Development specialization.</p>
+                        </article>
+                        <article class="timeline-item">
+                            <p class="timeline-meta">JAN 2026&ndash;MAR 2026 &bull; ZUITT</p>
+                            <h3>AWS Fundamentals Certificate</h3>
+                            <p>EC2, DynamoDB, S3, Lambda, API Gateway, and serverless fundamentals.</p>
+                        </article>
+                        <article class="timeline-item">
+                            <p class="timeline-meta">OCT 17, 2025 &bull; ACHIEVEMENT</p>
+                            <h3>CITE Dev Exhibit 1.0</h3>
+                            <p>Recognized for participation and project presentation.</p>
+                        </article>
+                        <article class="timeline-item">
+                            <p class="timeline-meta">A.Y. 2023&ndash;2025 &bull; APPRECIATION</p>
+                            <h3>CITE Success Ladder &amp; Trojan Awards</h3>
+                            <p>Completed Level 1 and Level 2 requirements, Trojan Awards 2025.</p>
+                        </article>
+                    </div>
+                </aside>
             </div>
         </section>
 
-        <section id="contact" class="panel reveal">
-            <h2>Contact</h2>
-            <p>Open to software engineering internships, junior developer roles, and collaborative technical projects.</p>
-            <div class="contact-links">
-                <a class="contact-link" href="mailto:hansleepo@gmail.com">hansleepo@gmail.com</a>
-                <a class="contact-link" href="tel:+639766613999">+63 976 661 3999</a>
-                <a class="contact-link" href="https://www.linkedin.com/in/hans-lee-langit-659999296" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                <a class="contact-link" href="https://github.com/kitoaltez" target="_blank" rel="noopener noreferrer">GitHub</a>
-                <a class="contact-link" href="resume.html" target="_blank" rel="noopener noreferrer">View Resume</a>
+        <!-- 6. Open Source / GitHub -->
+        <section id="opensource" class="section surface-band" aria-labelledby="github-title">
+            <div class="container">
+                <div class="github-head reveal">
+                    <p class="eyebrow">// LIVE FROM GITHUB</p>
+                    <h2 id="github-title">Open source<span class="accent-dot">.</span></h2>
+                    <p class="section-sub">
+                        Live activity from <a class="inline-green-link" href="https://github.com/kitoaltez" target="_blank" rel="noopener noreferrer">@kitoaltez &nearr;</a>
+                    </p>
+                </div>
+
+                <div class="gh-stats reveal" aria-label="GitHub profile statistics">
+                    <div class="gh-stat-card glow-card">
+                        <span class="gh-stat-value" id="gh-stars">&mdash;</span>
+                        <span class="gh-stat-label">STARS EARNED</span>
+                    </div>
+                    <div class="gh-stat-card glow-card">
+                        <span class="gh-stat-value" id="gh-repos">&mdash;</span>
+                        <span class="gh-stat-label">PUBLIC REPOS</span>
+                    </div>
+                    <div class="gh-stat-card glow-card">
+                        <span class="gh-stat-value" id="gh-followers">&mdash;</span>
+                        <span class="gh-stat-label">FOLLOWERS</span>
+                    </div>
+                </div>
+
+                <div class="repo-grid reveal" id="gh-repo-grid" aria-live="polite">
+                    <div class="repo-card glow-card repo-loading">
+                        <p class="mono-muted">Loading public repositories from GitHub&hellip;</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Contact CTA -->
+        <section id="contact" class="section contact-section" aria-labelledby="contact-title">
+            <div class="contact-glow" aria-hidden="true"></div>
+            <div class="container contact-inner reveal">
+                <p class="hero-badge center-badge">
+                    <span class="badge-dot" aria-hidden="true"></span>
+                    OPEN TO INTERNSHIPS &amp; JUNIOR DEVELOPER ROLES
+                </p>
+                <h2 id="contact-title" class="contact-heading">Let's build something<span class="accent-dot">.</span></h2>
+                <p class="contact-sub">
+                    Available for software engineering internships, junior roles, and collaborative technical projects.
+                </p>
+                <div class="contact-actions">
+                    <a class="button primary lg" href="mailto:hansleepo@gmail.com">Start a conversation &rarr;</a>
+                    <button class="button ghost lg" type="button" id="copy-email-btn" data-email="hansleepo@gmail.com">Copy email</button>
+                </div>
+                <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+                <p class="contact-meta">
+                    <a href="mailto:hansleepo@gmail.com">hansleepo@gmail.com</a>
+                    <span>&bull;</span>
+                    <a href="tel:+639766613999">+63 976 661 3999</a>
+                    <span>&bull;</span>
+                    <a href="resume.html" target="_blank" rel="noopener noreferrer">Resume (Web / PDF)</a>
+                    <span>&bull;</span>
+                    <a href="resume.txt" target="_blank" rel="noopener noreferrer">Plain Text</a>
+                </p>
             </div>
         </section>
     </main>
 
-    <footer>
-        <p>&copy; <span id="year"></span> Hans Lee G. Langit. All rights reserved.</p>
+    <!-- 8. Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-top">
+                <div>
+                    <p class="footer-brand">Hans Lee G. Langit</p>
+                    <p class="footer-role">System Developer &bull; BSIT Student &bull; PHINMA University of Pangasinan</p>
+                </div>
+                <div class="footer-links">
+                    <a href="https://github.com/kitoaltez" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.linkedin.com/in/hans-lee-langit-659999296" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="resume.html" target="_blank" rel="noopener noreferrer">Resume</a>
+                    <a href="#top">Top &uarr;</a>
+                </div>
+            </div>
+            <p class="footer-copy">&copy; <span id="year">2026</span> Hans Lee G. Langit. All rights reserved.</p>
+        </div>
     </footer>
+
+    <!-- Case Study Modal -->
+    <dialog id="case-study-dialog" class="case-dialog" aria-labelledby="case-title">
+        <div class="case-dialog-inner">
+            <div class="case-dialog-header">
+                <div>
+                    <p id="case-eyebrow" class="eyebrow"></p>
+                    <h2 id="case-title">Project Case Study</h2>
+                </div>
+                <button class="dialog-close" type="button" aria-label="Close case study">ESC / Close</button>
+            </div>
+            <div class="case-dialog-media">
+                <img id="case-image" src="assets/verif_admin.png" alt="">
+                <p id="case-caption" class="case-caption"></p>
+            </div>
+            <div id="case-thumbs" class="case-thumbs" role="group" aria-label="Project screenshots"></div>
+            <div class="case-dialog-content">
+                <p id="case-overview" class="case-overview"></p>
+                <div class="case-meta-grid">
+                    <div>
+                        <h3>Role</h3>
+                        <p id="case-role"></p>
+                    </div>
+                    <div>
+                        <h3>Timeline</h3>
+                        <p id="case-timeline"></p>
+                    </div>
+                    <div>
+                        <h3>Status</h3>
+                        <p id="case-status"></p>
+                    </div>
+                </div>
+                <div class="case-section">
+                    <h3>Challenge</h3>
+                    <p id="case-challenge"></p>
+                </div>
+                <div class="case-section">
+                    <h3>Key Contributions</h3>
+                    <ul id="case-contributions" class="case-list"></ul>
+                </div>
+                <div class="case-section">
+                    <h3>Tech Stack</h3>
+                    <ul id="case-stack" class="stack-chips"></ul>
+                </div>
+                <div class="project-actions">
+                    <a id="case-github" class="button primary" href="https://github.com/kitoaltez" target="_blank" rel="noopener noreferrer">View GitHub Profile &rarr;</a>
+                    <a class="button ghost" href="#contact" data-close-dialog>Discuss this project</a>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
     <script src="script.js"></script>
 </body>
 </html>

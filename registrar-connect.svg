@@ -1,15 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc" shape-rendering="crispEdges">
-  <title id="title">RegistrarConnect portal illustration</title>
-  <desc id="desc">A pixel-art school portal dashboard shows transaction status cards and document processing.</desc>
-  <rect width="640" height="360" fill="#101a35"/>
-  <rect x="48" y="35" width="544" height="290" fill="#1e2d58" stroke="#9aa0ff" stroke-width="4"/>
-  <rect x="48" y="35" width="544" height="42" fill="#293d72"/>
-  <rect x="70" y="51" width="16" height="16" fill="#59e7a5"/><text x="100" y="63" fill="#f4f6ff" font-family="monospace" font-size="16" font-weight="bold">REGISTRARCONNECT</text>
-  <rect x="74" y="101" width="134" height="192" fill="#182648"/>
-  <g fill="#9aa0ff"><rect x="92" y="124" width="78" height="8"/><rect x="92" y="153" width="60" height="8"/><rect x="92" y="182" width="88" height="8"/><rect x="92" y="211" width="70" height="8"/><rect x="92" y="240" width="55" height="8"/></g>
-  <rect x="232" y="101" width="330" height="64" fill="#2b4080"/><rect x="250" y="118" width="42" height="30" fill="#59e7a5"/><path d="M260 133l8 8 15-17" fill="none" stroke="#10213a" stroke-width="5"/><text x="312" y="128" fill="#f4f6ff" font-family="monospace" font-size="13">REQUEST APPROVED</text><text x="312" y="148" fill="#b7c2ff" font-family="monospace" font-size="12">Document claim ready</text>
-  <g fill="#24376b"><rect x="232" y="184" width="154" height="109"/><rect x="408" y="184" width="154" height="109"/></g>
-  <g fill="#f9d94f"><rect x="251" y="204" width="66" height="8"/><rect x="427" y="204" width="72" height="8"/></g>
-  <g fill="#8f95ff"><rect x="251" y="227" width="100" height="7"/><rect x="251" y="245" width="80" height="7"/><rect x="427" y="227" width="105" height="7"/><rect x="427" y="245" width="70" height="7"/></g>
-  <text x="70" y="315" fill="#59e7a5" font-family="monospace" font-size="13">SECURE STUDENT SERVICES // ONLINE</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">RegistrarConnect portal preview</title>
+  <desc id="desc">A dark institutional portal dashboard showing navigation, approved status banner with code-green check, and tracking cards.</desc>
+  <rect width="640" height="360" fill="#0a0a0a"/>
+  <rect x="44" y="36" width="552" height="288" rx="12" fill="#121212" stroke="#212121" stroke-width="1.5"/>
+  <rect x="44" y="36" width="552" height="42" rx="12" fill="#161616"/>
+  <rect x="44" y="66" width="552" height="12" fill="#161616"/>
+  <line x1="44" y1="78" x2="596" y2="78" stroke="#212121" stroke-width="1"/>
+  <text x="68" y="61" fill="#f2f2f2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.06em">REGISTRARCONNECT</text>
+  <rect x="484" y="47" width="90" height="20" rx="10" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1"/>
+  <text x="529" y="61" text-anchor="middle" fill="#22d472" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">PORTAL UI</text>
+
+  <rect x="66" y="100" width="128" height="200" rx="8" fill="#0a0a0a" stroke="#212121" stroke-width="1"/>
+  <rect x="82" y="120" width="94" height="8" rx="4" fill="#22d472"/>
+  <rect x="82" y="146" width="76" height="7" rx="3.5" fill="#2e2e2e"/>
+  <rect x="82" y="170" width="88" height="7" rx="3.5" fill="#2e2e2e"/>
+  <rect x="82" y="194" width="66" height="7" rx="3.5" fill="#2e2e2e"/>
+  <rect x="82" y="218" width="82" height="7" rx="3.5" fill="#2e2e2e"/>
+  <rect x="82" y="242" width="60" height="7" rx="3.5" fill="#2e2e2e"/>
+
+  <rect x="214" y="100" width="358" height="72" rx="8" fill="#161616" stroke="#22d472" stroke-width="1" stroke-opacity="0.45"/>
+  <circle cx="248" cy="136" r="16" fill="#0d2618" stroke="#18a355" stroke-width="1"/>
+  <path d="M241 136l5 5 10-11" fill="none" stroke="#22d472" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="278" y="132" fill="#f2f2f2" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">Document Request Approved</text>
+  <text x="278" y="151" fill="#9a9a9a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Ready for claiming &bull; Live tracking</text>
+
+  <rect x="214" y="188" width="170" height="112" rx="8" fill="#0a0a0a" stroke="#212121" stroke-width="1"/>
+  <rect x="232" y="208" width="74" height="7" rx="3.5" fill="#9a9a9a"/>
+  <rect x="232" y="228" width="122" height="7" rx="3.5" fill="#2e2e2e"/>
+  <rect x="232" y="244" width="94" height="7" rx="3.5" fill="#242424"/>
+  <rect x="232" y="268" width="76" height="16" rx="5" fill="#0d2618" stroke="#18a355" stroke-width="1"/>
+
+  <rect x="402" y="188" width="170" height="112" rx="8" fill="#0a0a0a" stroke="#212121" stroke-width="1"/>
+  <rect x="420" y="208" width="84" height="7" rx="3.5" fill="#9a9a9a"/>
+  <rect x="420" y="228" width="114" height="7" rx="3.5" fill="#2e2e2e"/>
+  <rect x="420" y="244" width="80" height="7" rx="3.5" fill="#242424"/>
+  <rect x="420" y="268" width="88" height="16" rx="5" fill="#1a1a1a" stroke="#2e2e2e" stroke-width="1"/>
 </svg>
